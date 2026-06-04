@@ -1,0 +1,5 @@
+{
+    "n_features": 30,
+    "initial_data_dir": "./interaction/input/initial",
+    "save_dir": "./interaction/output"
+}

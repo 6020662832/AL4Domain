@@ -1,0 +1,12 @@
+
+
+{
+    "data_dir": "data/101_ObjectCategories",
+    "shuffle": false,
+    "seed": 0,
+    "trials": 3,
+    "margin": 1.0,
+    "weight": 0.1,
+    "epochl": 30,
+    "num_workers": 0
+}

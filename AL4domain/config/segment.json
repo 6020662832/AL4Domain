@@ -1,0 +1,15 @@
+{
+    "data_dir": "data/seg",
+    "initial_data_dir": "./interaction/input/initial",
+    "save_dir": "./interaction/seg/output",
+    "shuffle": false,
+    "seed": 0,
+    "num_workers": 0,
+    "lr": 0.0003,
+    "epoch_num": 1,
+    "batch_size": 128,
+    "start": 500,
+    "query_number": 100,
+    "wdecay": 0.00001,
+    "num_train": 6504
+}
